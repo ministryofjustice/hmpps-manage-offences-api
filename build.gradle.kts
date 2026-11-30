@@ -19,7 +19,7 @@ dependencies {
 
   implementation("org.springframework.boot:spring-boot-starter-flyway")
   runtimeOnly("org.flywaydb:flyway-database-postgresql")
-  runtimeOnly("org.postgresql:postgresql:42.7.14")
+  runtimeOnly("org.postgresql:postgresql:42.7.15")
 
   implementation("io.opentelemetry.instrumentation:opentelemetry-instrumentation-annotations:2.34.0")
 
@@ -36,10 +36,6 @@ dependencies {
   implementation("org.springframework.boot:spring-boot-starter-actuator")
   implementation("org.springframework.boot:spring-boot-starter-cache")
   implementation("org.springframework.security:spring-security-config")
-  // Temporarily pin swagger-ui for dompurify issues CVE-2026-11680(2-4)
-  constraints {
-    implementation("org.webjars:swagger-ui:5.35.1")
-  }
 
   implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.0")
 
