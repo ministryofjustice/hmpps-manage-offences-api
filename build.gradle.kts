@@ -42,7 +42,7 @@ dependencies {
   implementation("software.amazon.awssdk:sts")
   implementation("software.amazon.awssdk:netty-nio-client")
 
-  implementation("uk.gov.justice.service.hmpps:hmpps-sqs-spring-boot-starter:7.6.0")
+  implementation("uk.gov.justice.service.hmpps:hmpps-sqs-spring-boot-starter:7.7.0")
 
   testImplementation("org.springframework.boot:spring-boot-starter-test") {
     exclude(group = "junit")
@@ -57,7 +57,7 @@ dependencies {
     exclude(group = "io.swagger.parser.v3", module = "swagger-parser-v2-converter")
   }
   testImplementation("org.wiremock:wiremock-standalone:3.13.3")
-  testImplementation("io.opentelemetry:opentelemetry-sdk-testing:1.69.0")
+  testImplementation("io.opentelemetry:opentelemetry-sdk-testing:1.69.1")
   testImplementation("org.testcontainers:postgresql:1.21.4")
   testImplementation("org.apache.commons:commons-csv:1.14.1")
 }
